@@ -48,8 +48,8 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold mb-4">Portals</h4>
             <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="/school/turnjoy/login" className="hover:text-white transition-colors">Student Portal</a></li>
-              <li><a href="/school/turnjoy/login" className="hover:text-white transition-colors">Parent Portal</a></li>
+              <li><a href="https://lms-a5n7.onrender.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Student Portal</a></li>
+              <li><a href="https://lms-a5n7.onrender.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Parent Portal</a></li>
               <li><a href="/school/turnjoy/admin" className="hover:text-white transition-colors">Staff Admin</a></li>
               <li><a href="#" className="hover:text-white transition-colors">Library Access</a></li>
             </ul>

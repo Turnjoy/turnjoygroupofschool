@@ -20,12 +20,14 @@ export default function AdmissionGuidelines() {
             </p>
 
             <div className="grid gap-4 sm:grid-cols-2">
-              <Link
-                href="/school/turnjoy/login"
+              <a
+                href="https://lms-a5n7.onrender.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-primary text-center"
               >
                 Start Admission Inquiry
-              </Link>
+              </a>
               <Link
                 href="#sections"
                 className="btn-secondary text-center"

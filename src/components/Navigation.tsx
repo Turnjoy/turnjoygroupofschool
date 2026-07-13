@@ -19,13 +19,15 @@ export default function Navigation() {
 
           {/* Portal Buttons */}
           <div className="flex items-center space-x-4">
-            <Link 
-              href="/school/turnjoy/login"
+            <a
+              href="https://lms-a5n7.onrender.com/login"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center space-x-2 btn-secondary"
             >
               <LogIn className="w-5 h-5" />
               <span>Portal Login</span>
-            </Link>
+            </a>
             <Link 
               href="/school/turnjoy/admin"
               className="flex items-center space-x-2 btn-primary"

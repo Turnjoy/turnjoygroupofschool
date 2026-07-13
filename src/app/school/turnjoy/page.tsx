@@ -1,10 +1,10 @@
-import Navigation from "@/components/Navigation"
-import HeroBanner from "@/components/HeroBanner"
-import AdmissionGuidelines from "@/components/AdmissionGuidelines"
-import SchoolExperience from "@/components/SchoolExperience"
-import SchoolSections from "@/components/SchoolSections"
-import FeaturesHighlight from "@/components/FeaturesHighlight"
-import Footer from "@/components/Footer"
+import Navigation from "../../../components/Navigation"
+import HeroBanner from "../../../components/HeroBanner"
+import AdmissionGuidelines from "../../../components/AdmissionGuidelines"
+import SchoolExperience from "../../../components/SchoolExperience"
+import SchoolSections from "../../../components/SchoolSections"
+import FeaturesHighlight from "../../../components/FeaturesHighlight"
+import Footer from "../../../components/Footer"
 
 export default function TurnJoySchoolPage() {
   return (
