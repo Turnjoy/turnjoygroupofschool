@@ -20,7 +20,7 @@ export default function Navigation() {
           {/* Portal Buttons */}
           <div className="flex items-center space-x-4">
             <a
-              href="https://lms-a5n7.onrender.com/login"
+              href="https://turnjoy.lms-a5n7.onrender.com/login"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center space-x-2 btn-secondary"
